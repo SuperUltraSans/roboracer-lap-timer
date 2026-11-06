@@ -1,0 +1,25 @@
+# 가상환경·캐시
+.venv/
+__pycache__/
+*.py[cod]
+
+# 빌드 결과
+build/
+dist/
+RoboRacer_Lap_Timer/
+# 이름을 바꾸기 전에 만든 exe 폴더(안에 세션 기록이 있다)
+*Roboracer_Timer/
+*.spec
+*.lnk
+
+# 현장 설정과 기록: 경기장 사진, 사람, 팀 이름이 담기므로 올리지 않는다
+config.json
+config_before_realign.json
+reference*.png
+calibration_check.png
+sessions/
+logs/
+# 런처가 실행 중에 쓰는 파일. 비정상 종료하면 남고, 팀 이름이 들어 있다
+.team_name
+.team_name.tmp
+.stop_request

@@ -1,0 +1,8 @@
+* text=auto
+*.py text eol=lf
+*.md text eol=lf
+*.txt text eol=lf
+# Windows PowerShell 5.1에서 돌리는 스크립트
+*.ps1 text eol=crlf
+*.gif binary
+*.mp4 binary
